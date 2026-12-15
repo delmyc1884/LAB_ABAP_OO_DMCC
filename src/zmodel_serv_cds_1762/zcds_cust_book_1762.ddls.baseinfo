@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "/DMO/BOOKING"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_CUSTOMER_ROOT_1762"
+    ]
+  }
+}

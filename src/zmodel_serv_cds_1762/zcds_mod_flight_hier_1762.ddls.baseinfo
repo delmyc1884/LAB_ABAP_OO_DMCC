@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "DDDDL_HIERARCHY",
+      "ZCDS_FLIGHT_HIERA_1762"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "/DMO/CUSTOMER"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_CUST_BOOK_1762",
+      "/DMO/AIRPORT"
+    ]
+  }
+}

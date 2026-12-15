@@ -1,0 +1,4 @@
+@EndUserText.label: 'Servicio de consulta de clientes'
+define service ZSD_CUSTOM_DETAIL_1762 {
+  expose ZCDS_CUSTOM_DETAIL_1762 as Customers;
+}

@@ -1,0 +1,16 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZCDS_CUSTOMER_ROOT_1762"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_CHILD_PROJ_1762",
+      "ZCDS_CUST_BOOK_1762",
+      "/DMO/AIRPORT"
+    ],
+    "BASE": [
+      "ZCDS_CUSTOMER_ROOT_1762",
+      "ZCDS_CUSTOMER_ROOT_1762"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "/DMO/TRAVEL"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_AGENCY_1762"
+    ]
+  }
+}

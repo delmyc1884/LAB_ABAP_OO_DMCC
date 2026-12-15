@@ -8,13 +8,13 @@ CLASS zcl_lab_02_product_dmcc DEFINITION
       IMPORTING iv_product TYPE matnr.
 
     METHODS set_creationdate
-      IMPORTING iv_creation_date TYPE zdate.
+      IMPORTING iv_creation_date TYPE d.
 
   PROTECTED SECTION.
 
   PRIVATE SECTION.
     DATA product TYPE matnr.
-    DATA creation_date TYPE zdate.
+    DATA creation_date TYPE d.
 
 ENDCLASS.
 

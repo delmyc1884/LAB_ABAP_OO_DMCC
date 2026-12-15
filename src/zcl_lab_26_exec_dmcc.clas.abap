@@ -1,14 +1,14 @@
-class ZCL_LAB_26_EXEC_DMCC definition
-  public
-  final
-  create public .
+CLASS zcl_lab_26_exec_dmcc DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
 
-public section.
-protected section.
-private section.
+  PUBLIC SECTION.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
 ENDCLASS.
 
 
 
-CLASS ZCL_LAB_26_EXEC_DMCC IMPLEMENTATION.
+CLASS zcl_lab_26_exec_dmcc IMPLEMENTATION.
 ENDCLASS.

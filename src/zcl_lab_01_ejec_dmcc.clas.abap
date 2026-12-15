@@ -73,7 +73,7 @@ CLASS zcl_lab_01_ejec_dmcc IMPLEMENTATION.
     ).
 
     DATA:
-      lv_date       TYPE zdate,
+      lv_date       TYPE d,
       lv_first_name TYPE string,
       lv_last_name  TYPE string,
       lv_surname    TYPE string.

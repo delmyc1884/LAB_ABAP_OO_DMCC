@@ -6,10 +6,10 @@ CLASS zcl_lab_03_contract_dmcc DEFINITION
     DATA cntr_type TYPE c LENGTH 2.
 
     METHODS set_creation_date
-      IMPORTING iv_creation_date TYPE zdate.
+      IMPORTING iv_creation_date TYPE d.
 
   PROTECTED SECTION.
-    DATA creation_date TYPE zdate.
+    DATA creation_date TYPE d.
 
   PRIVATE SECTION.
     DATA client TYPE string.

@@ -2,21 +2,21 @@ CLASS zcl_lab_08_work_record_dmcc DEFINITION FINAL.
   PUBLIC SECTION.
     CLASS-METHODS open_new_record
       IMPORTING
-        iv_date       TYPE zdate
+        iv_date TYPE d
         iv_first_name TYPE string
         iv_last_name  TYPE string
         iv_surname    TYPE string OPTIONAL.
 
     CLASS-METHODS get_record
       EXPORTING
-        ev_date       TYPE zdate
+        ev_date TYPE d
         ev_first_name TYPE string
         ev_last_name  TYPE string
         ev_surname    TYPE string.
 
   PRIVATE SECTION.
     CLASS-DATA:
-      date       TYPE zdate,
+     date TYPE d,
       first_name TYPE string,
       last_name  TYPE string,
       surname    TYPE string.

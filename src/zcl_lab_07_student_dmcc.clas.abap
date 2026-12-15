@@ -4,10 +4,10 @@ CLASS zcl_lab_07_student_dmcc DEFINITION
   CREATE PUBLIC.
 
   PUBLIC SECTION.
-    DATA birth_date TYPE zdate READ-ONLY.
+    DATA birth_date TYPE d READ-ONLY.
 
     METHODS set_birth_date
-      IMPORTING iv_birth_date TYPE zdate.
+      IMPORTING iv_birth_date TYPE d.
 
 ENDCLASS.
 

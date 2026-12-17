@@ -1,0 +1,13 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZCDS_ROOT_AIRPOT_1762"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_CITY_ASSOC_1762"
+    ],
+    "BASE": [
+      "ZCDS_ROOT_AIRPOT_1762"
+    ]
+  }
+}

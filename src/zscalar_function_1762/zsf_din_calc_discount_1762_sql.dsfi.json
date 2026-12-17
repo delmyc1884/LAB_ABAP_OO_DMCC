@@ -1,0 +1,13 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Descuentos",
+    "originalLanguage": "en"
+  },
+  "scalarFunctionName": "ZSF_DIN_CALC_DISCOUNT_1762",
+  "engine": "sqlEngine",
+  "sqlProperties": {
+    "amdpReference": "ZCL_CALC_DISCOUNT_1762=>GET_REAL_PRICE",
+    "autoExposedInSqlServices": false
+  }
+}

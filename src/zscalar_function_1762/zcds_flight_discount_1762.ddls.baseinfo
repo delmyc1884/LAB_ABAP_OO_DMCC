@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "/DMO/FLIGHT"
+    ],
+    "SCALAR_FUNCTION": [
+      "ZSF_CALC_DISCOUNT_1762"
+    ]
+  }
+}

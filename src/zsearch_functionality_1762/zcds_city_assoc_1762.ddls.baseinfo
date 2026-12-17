@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZCDS_CITY_TEXT_1762",
+      "/DMO/CUSTOMER"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_CITY_TEXT_1762"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Implementacion SQL descuento",
+    "originalLanguage": "en"
+  },
+  "scalarFunctionName": "ZSF_CALC_DISCOUNT_1762",
+  "engine": "sqlEngine",
+  "sqlProperties": {
+    "amdpReference": "ZCL_CALC_DISCOUNT_1762=>GET_DISCOUNT",
+    "autoExposedInSqlServices": false
+  }
+}

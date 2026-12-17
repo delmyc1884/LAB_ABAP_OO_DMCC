@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZCDS_FLIGHT_DISCOUNT_1762"
+    ],
+    "SCALAR_FUNCTION": [
+      "ZSF_DIN_CALC_DISCOUNT_1762"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "/DMO/AIRPORT"
+    ],
+    "ASSOCIATED": [
+      "ZCDS_CITY_ASSOC_1762"
+    ]
+  }
+}

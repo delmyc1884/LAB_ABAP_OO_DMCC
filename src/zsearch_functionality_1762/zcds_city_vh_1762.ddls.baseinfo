@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZCDS_CITY_ASSOC_1762",
+      "ZCDS_CITY_TEXT_1762"
+    ]
+  }
+}

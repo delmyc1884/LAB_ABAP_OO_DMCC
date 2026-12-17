@@ -1,0 +1,14 @@
+
+define accesspolicy ZAC_AUDITING_ASPECT_1762 {
+
+    @EndUserText.label: 'Aspecto personalizado de facturas'
+
+    define aspect ZAC_AUDITING_ASPECT_1762
+      as select from ZCDS_AUDITING_ASPECT_1762
+      with user element CreatedBy
+    {
+        CreatedBy,
+        CustomerName
+    }
+
+}

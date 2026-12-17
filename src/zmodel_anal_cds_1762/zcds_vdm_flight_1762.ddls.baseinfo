@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "/DMO/FLIGHT"
+    ],
+    "ASSOCIATED": [
+      "/DMO/CARRIER"
+    ]
+  }
+}

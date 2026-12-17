@@ -1,0 +1,11 @@
+
+@EndUserText.label: 'Control de acceso por usuario'
+@MappingRole: true
+
+define role ZAC_USER_ASPECT_1762 {
+
+    grant select on ZCDS_COM_INV_2_1762
+
+        where CreatedBy = aspect user;
+
+}

@@ -1,0 +1,10 @@
+@EndUserText.label: 'Airport Inherited Access Control'
+@MappingRole: true
+
+define role ZAC_AIRPORT_3_1762
+{
+    grant select on ZCDS_AIRPORT_3_1762
+        where inheriting conditions
+              from entity ZCDS_AIRPORT_2_1762
+          and AirportId = 'MUC';
+}

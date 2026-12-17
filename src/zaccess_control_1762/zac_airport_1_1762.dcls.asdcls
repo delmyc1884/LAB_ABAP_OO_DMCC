@@ -1,0 +1,8 @@
+@EndUserText.label: 'Airport Literal Access Control'
+@MappingRole: true
+
+define role ZAC_AIRPORT_1_1762
+{
+    grant select on ZCDS_AIRPORT_1_1762
+        where Country = 'US';
+}

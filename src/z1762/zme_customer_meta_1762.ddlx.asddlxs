@@ -1,0 +1,20 @@
+@Metadata.layer: #CORE
+
+annotate entity ZCDS_CUSTOMER_META_1762
+  with parameters
+    @EndUserText.label: 'Ciudad del cliente'
+    pCity
+{
+  @UI.lineItem: [
+    { position: 10, importance: #MEDIUM },
+    { type: #FOR_ACTION,
+      dataAction: 'get_customer',
+      label: 'Consultar cliente' }
+  ]
+  CustomerID;
+
+  @UI.lineItem: [
+    { position: 20, importance: #MEDIUM }
+  ]
+  City;
+}
